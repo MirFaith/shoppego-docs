@@ -1,6 +1,11 @@
 # Domain Troubleshoot
 
-If your domain has any issues or displays Error 1014, CNAME Cross-User Banned or others, you need to re-check your domain settings. There are 3 things you need to check:
+If your domain has any issues or displays Error 1014, CNAME Cross-User Banned or others, you need to re-check your domain settings. There are 4 things you need to check:
+
+1. [You need to make sure you have re-added the Custom domain to the Custom domain settings in your store.](domain-troubleshoot.md#you-need-to-make-sure-you-have-re-added-the-custom-domain-to-the-custom-domain-settings-in-your-stor)
+2. [If you manage your DNS on the Cloudflare platform, you need to make sure your Proxy status setting is set to DNS Only.](domain-troubleshoot.md#if-you-manage-your-dns-on-the-cloudflare-platform-you-need-to-make-sure-your-proxy-status-setting-is)
+3. [If your setting has just been made, you need to wait until it fully propagates.](domain-troubleshoot.md#if-your-setting-has-just-been-made-you-need-to-wait-until-it-fully-propagates)
+4. [If your domain's SSL is still not active after you resubmit, you need to update your domain's nameservers to use Cloudflare.](domain-troubleshoot.md#if-your-domains-ssl-is-still-not-active-after-you-resubmit-you-need-to-update-your-domains-nameserve)
 
 ## You need to make sure you have re-added the Custom domain to the Custom domain settings in your store.
 
@@ -49,3 +54,13 @@ For this, you can check the section:
 ## If your setting has just been made, you need to wait until it fully propagates.
 
 In this situation, the domain setting will usually take 24-48 hours to fully propagate. If your settings has just been done, you will need to wait for the period notified.
+
+## If your domain's SSL is still not active after you resubmit, you need to update your domain's nameservers to use Cloudflare.
+
+For this setting, you can find more information at:
+
+[https://docs.shoppego.my/welcome/en/settings/custom-domain/cloudflare](https://docs.shoppego.my/welcome/en/settings/custom-domain/cloudflare)
+
+{% content-ref url="cloudflare.md" %}
+[cloudflare.md](cloudflare.md)
+{% endcontent-ref %}

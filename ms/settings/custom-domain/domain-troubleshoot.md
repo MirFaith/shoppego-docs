@@ -1,11 +1,12 @@
 # Domain Troubleshoot
 
-Sekiranya, domain anda mempunyai sebarang isu atau memaparkan error Error 1014, CNAME Cross-User Banned atau lain-lain, anda perlu lakukan semakan semula terhadap penetapan domain anda itu. Terdapat 4 perkara yang anda perlu lakukan semakan:<br>
+Sekiranya, domain anda mempunyai sebarang isu atau memaparkan error Error 1014, CNAME Cross-User Banned atau lain-lain, anda perlu lakukan semakan semula terhadap penetapan domain anda itu. Terdapat 5 perkara yang anda perlu lakukan semakan:<br>
 
 1. [Anda perlu pastikan anda sudah lakukan penambahan semula Custom domain tersebut pada penetapan Custom domain di store anda.](domain-troubleshoot.md#anda-perlu-pastikan-anda-sudah-lakukan-penambahan-semula-custom-domain-tersebut-pada-penetapan-custo)
 2. [Sekiranya anda menguruskan DNS anda di platform Cloudflare, anda perlu pastikan penetapan Proxy status anda itu ditetapkan kepada DNS Only.](domain-troubleshoot.md#sekiranya-anda-menguruskan-dns-anda-di-platform-cloudflare-anda-perlu-pastikan-penetapan-proxy-statu)
 3. [Jika penetapan anda itu baru sahaja dilakukan, anda perlu tunggu sehingga ia propagate sepenuhnya.](domain-troubleshoot.md#jika-penetapan-anda-itu-baru-sahaja-dilakukan-anda-perlu-tunggu-sehingga-ia-propagate-sepenuhnya)
 4. [Sekiranya SSL domain anda masih tidak aktif setelah anda resubmit, anda perlu lakukan perubahan Nameserver domain anda itu untuk menggunakan Cloudflare](domain-troubleshoot.md#sekiranya-ssl-domain-anda-masih-tidak-aktif-setelah-anda-resubmit-anda-perlu-lakukan-perubahan-names)
+5. [Untuk pengguna yang menggunakan domain provider dari Namecheap, kami galakkan anda berpindah ke Cloudflare](domain-troubleshoot.md#untuk-pengguna-yang-menggunakan-domain-provider-dari-namecheap-kami-galakkan-anda-berpindah-ke-cloud)
 
 ## Anda perlu pastikan anda sudah lakukan penambahan semula Custom domain tersebut pada penetapan Custom domain di store anda.
 
@@ -56,6 +57,18 @@ Untuk ini, anda boleh semak pada bahagian:
 Untuk situasi ini, penetapan domain itu selalunya akan ambil masa dalam 24-48 jam untuk ia propagate sepenuhnya. Sekiranya, penetapan anda itu baru sahaja dilakukan anda perlu tunggu dalam tempoh yang dimaklumkan itu.
 
 ## Sekiranya SSL domain anda masih tidak aktif setelah anda resubmit, anda perlu lakukan perubahan Nameserver domain anda itu untuk menggunakan Cloudflare
+
+Untuk penetapan ini, anda boleh dapatkan info lanjut di:
+
+[https://docs.shoppego.my/welcome/ms/settings/custom-domain/cloudflare](https://docs.shoppego.my/welcome/ms/settings/custom-domain/cloudflare)
+
+{% content-ref url="cloudflare.md" %}
+[cloudflare.md](cloudflare.md)
+{% endcontent-ref %}
+
+## Untuk pengguna yang menggunakan domain provider dari Namecheap, kami galakkan anda berpindah ke Cloudflare
+
+Jika anda membeli domain dari Namecheap, kami galakkan anda berpindah ke Cloudflare kerana kami dapati DNS Namecheap kurang stabil dan ia lebih baik anda lakukan perubahan untuk menggunakan Nameserver dari Cloudflare itu sendiri.
 
 Untuk penetapan ini, anda boleh dapatkan info lanjut di:
 

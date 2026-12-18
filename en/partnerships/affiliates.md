@@ -4,7 +4,7 @@ At Shoppego, you can already have your own affiliate account to promote our plat
 
 To register for an affiliate account, you can use the link below:
 
-{% embed url="<https://admin.shoppego.my/signup/affiliate>" %}
+<a href="https://admin.shoppego.my/signup/affiliate" target="_blank">https://admin.shoppego.my/signup/affiliate</a>
 
 After registration is complete, you will receive an email regarding your registration. If your account has been verified, you will receive a notification via email to log in as usual.
 
@@ -14,7 +14,7 @@ For users who already have a Shoppego account, you can simply log in to your Sho
 
 <figure><img src="../../.gitbook/assets/oAqRouuJJKz3ZmHWAovd.png" alt=""><figcaption></figcaption></figure>
 
-1. Next, you can log in as usual to your affiliate account using this link <https://my.shoppego.com/login>
+1. Next, you can log in as usual to your affiliate account using this link <a href="https://admin.shoppego.my/login" target="_blank">https://admin.shoppego.my/login</a>
 
 <figure><img src="../../.gitbook/assets/BDKo8G4Sg7X10pNDcoas.png" alt=""><figcaption></figcaption></figure>
 

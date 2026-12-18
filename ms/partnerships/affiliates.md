@@ -4,7 +4,7 @@ Di Shoppego, anda sudah boleh mempunyai akaun affiliate tersendiri untuk anda me
 
 Untuk pendaftaran akaun affiliate, anda boleh menggunakan pautan dibawah:
 
-{% embed url="<https://admin.shoppego.my/signup/affiliate>" %}
+<a href="https://admin.shoppego.my/signup/affiliate" target="_blank">https://admin.shoppego.my/signup/affiliate</a>
 
 Setelah pendaftaran dilakukan, anda akan dapat email berkenaan pendaftaran tersebut. Sekiranya, akaun anda sudah di sahkan, anda akan terima notifikasi melalui email untuk anda log masuk seperti biasa.
 
@@ -14,7 +14,7 @@ Bagi pengguna yang sudah mempunyai akaun Shoppego, anda boleh sahaja terus log m
 
 <figure><img src="../../.gitbook/assets/oAqRouuJJKz3ZmHWAovd.png" alt=""><figcaption></figcaption></figure>
 
-1. Seterusnya, anda boleh log masuk seperti biasa kedalam akaun affiliate anda menggunakan pautan ini <https://my.shoppego.com/login>
+1. Seterusnya, anda boleh log masuk seperti biasa kedalam akaun affiliate anda menggunakan pautan ini <a href="https://admin.shoppego.my/login" target="_blank">https://admin.shoppego.my/login</a>
 
 <figure><img src="../../.gitbook/assets/BDKo8G4Sg7X10pNDcoas.png" alt=""><figcaption></figcaption></figure>
 
